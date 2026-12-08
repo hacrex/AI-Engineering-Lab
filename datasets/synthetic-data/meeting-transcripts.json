@@ -1,0 +1,27 @@
+{
+  "description": "Synthetic meeting transcripts with ground-truth labels for the document-summarizer evaluation suite. Entirely fictional; no real persons or data.",
+  "version": "1.0",
+  "records": [
+    {
+      "id": "sync-alpha",
+      "text": "Weekly sync, platform team.\nThe team decided to adopt the new ingestion pipeline in Q2.\nAction item: Dev will benchmark throughput by next Tuesday.\nWe agreed to keep the old queue as a fallback for one quarter.\nRisk: the new pipeline depends on an unproven connector and might slip.\nLena will document the rollback plan before the pilot.\nEveryone acknowledged the budget cannot cover extra contractors.",
+      "expected_decisions": ["adopt the new ingestion pipeline", "keep the old queue as a fallback"],
+      "expected_action_items": ["benchmark throughput", "document the rollback plan"],
+      "expected_risks": ["unproven connector"]
+    },
+    {
+      "id": "postmortem-beta",
+      "text": "Incident postmortem for the checkout outage.\nWe resolved the incident by rolling back the pricing service.\nThe root cause review agreed that a missing timeout caused cascade failures.\nAction item: Nia will add timeout budgets to all outbound calls this sprint.\nConcern: the same pattern exists in two other services.\nOmar will run a dependency audit and report next week.\nA risk remains that retry storms can recur under load.",
+      "expected_decisions": ["rolling back the pricing service", "missing timeout caused cascade"],
+      "expected_action_items": ["timeout budgets", "dependency audit"],
+      "expected_risks": ["retry storms"]
+    },
+    {
+      "id": "roadmap-gamma",
+      "text": "Roadmap review with the design guild.\nThe guild approved the new design token system for all web properties.\nSami will migrate the marketing site to the tokens by end of month.\nBlocker: the token build lacks a published package, which delays every consumer.\nWe decided to freeze new component work until the migration completes.\nFollow-up: coordinate with the docs team on usage guidance.\nThere is a risk that legacy CSS overrides drift out of sync.",
+      "expected_decisions": ["design token system", "freeze new component work"],
+      "expected_action_items": ["migrate the marketing site", "usage guidance"],
+      "expected_risks": ["legacy CSS overrides drift"]
+    }
+  ]
+}

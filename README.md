@@ -60,3 +60,14 @@ These are options, not mandatory dependencies. Select the smallest stack that so
 This repository begins as a scaffold. A project is not considered complete merely because its directory or documentation exists. Use the status and acceptance criteria in each project README.
 
 See [ROADMAP.md](ROADMAP.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md).
+
+### Implemented projects
+
+- `01-llm-applications/document-summarizer` — MVP shipped: deterministic extractive core, FastAPI API (`POST /v1/summarize`), 16 passing tests including a synthetic-data evaluation suite, Dockerfile. See the [project README](01-llm-applications/document-summarizer/README.md).
+
+### Tooling
+
+- `make install / lint / test / run-project` (see `Makefile`; `PROJECT` variable selects the target).
+- Ruff configured at the repo root (`pyproject.toml`).
+- Pre-commit hooks (`.pre-commit-config.yaml`): whitespace, YAML/JSON validation, ruff lint + format.
+- CI (`.github/workflows/ci.yml`): lint job plus a Python 3.11/3.12 test matrix running the document-summarizer unit, API, and evaluation tests.
