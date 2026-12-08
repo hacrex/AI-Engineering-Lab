@@ -1,0 +1,17 @@
+name: Documentation checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required root documents
+        run: |
+          test -f README.md
+          test -f ROADMAP.md
+          test -f CONTRIBUTING.md
+          test -f SECURITY.md
+          test -f docs/PROJECT-INDEX.md
